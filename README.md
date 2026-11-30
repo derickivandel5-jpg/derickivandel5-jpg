@@ -1,5 +1,4 @@
-# Olá, eu sou o Derick 👋
-
+# Olá, eu sou o Derick
 **Analista de Sistemas** com base em qualidade de software. Trabalho com ERP web, onde transformo pedidos de cliente em regras de negócio claras, investigo o impacto de cada mudança antes de ela chegar ao usuário e valido o que foi entregue.
 
 ```
@@ -8,12 +7,12 @@ pedido do cliente → regra de negócio → impacto no sistema → teste com evi
 
 ### O que eu faço no dia a dia
 
-- 🔎 **Análise de requisitos e regras de negócio:** transformo o chamado em regras objetivas, dizendo em que situação cada uma vale e qual o resultado esperado.
-- 🧪 **Testes funcionais e regressivos:** planos de teste por tela, cenários positivos e negativos, evidência de cada passo.
-- 🧾 **Validação fiscal:** conferência de XML (NF-e, CT-e, MDF-e) contra o schema oficial e as Notas Técnicas.
-- 🗄️ **SQL Server:** consultas para provar o que a tela mostra e medir o impacto de uma correção.
-- 🔀 **Revisão de mudanças:** leitura de diff e pull requests para saber o que testar e o que pode quebrar.
-- 🤖 **Automação com IA:** fluxos reutilizáveis para pré-análise, documentação e evidências de teste.
+- **Análise de requisitos e regras de negócio:** transformo o chamado em regras objetivas, dizendo em que situação cada uma vale e qual o resultado esperado.
+- **Testes funcionais e regressivos:** planos de teste por tela, cenários positivos e negativos, evidência de cada passo.
+- **Validação fiscal:** conferência de XML (NF-e, CT-e, MDF-e) contra o schema oficial e as Notas Técnicas.
+- **SQL Server:** consultas para provar o que a tela mostra e medir o impacto de uma correção.
+- **Revisão de mudanças:** leitura de diff e pull requests para saber o que testar e o que pode quebrar.
+- **Automação com IA:** fluxos reutilizáveis para pré-análise, documentação e evidências de teste.
 
 ### Projeto em destaque: Rotina
 
@@ -32,8 +31,7 @@ Um sistema web de **conferência financeira** para pequenas empresas: compara o 
 - Login por convite, painel de administração e área "Minha conta".
 - Valores sempre em centavos inteiros: nenhum arredondamento esconde diferença.
 - 86 testes automáticos, com um banco simulado para provar login, conflitos e exclusão de conta.
-
-👉 [Ver o vídeo de apresentação na tela de entrada](https://rotina-86b.pages.dev) · código em repositório privado.
+[Ver o vídeo de apresentação na tela de entrada](https://rotina-86b.pages.dev) · código em repositório privado.
 
 ### Ferramentas
 
