@@ -1,9 +1,12 @@
 # Olá, eu sou o Derick
+
 **Analista de Sistemas** com base em qualidade de software. Trabalho com ERP web, onde transformo pedidos de cliente em regras de negócio claras, investigo o impacto de cada mudança antes de ela chegar ao usuário e valido o que foi entregue.
 
 ```
 pedido do cliente → regra de negócio → impacto no sistema → teste com evidência → entrega
 ```
+
+**[Ver o portfólio completo →](https://derickivandel5-jpg.github.io)** projetos, regras de negócio que escrevi, método de validação e como eu penso.
 
 ### O que eu faço no dia a dia
 
@@ -41,4 +44,4 @@ Um sistema web de **conferência financeira** para pequenas empresas: compara o 
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/derick-ivandel-scherer-2046042a6/)
+[Portfólio](https://derickivandel5-jpg.github.io) · [LinkedIn](https://www.linkedin.com/in/derick-ivandel-scherer-2046042a6/) · derickscherer.dev@gmail.com
