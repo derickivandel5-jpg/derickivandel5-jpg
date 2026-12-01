@@ -33,7 +33,8 @@ Um sistema web de **conferência financeira** para pequenas empresas: compara o 
 - Supabase (PostgreSQL) com segurança por linha: cada conta só enxerga o que é dela.
 - Login por convite, painel de administração e área "Minha conta".
 - Valores sempre em centavos inteiros: nenhum arredondamento esconde diferença.
-- 86 testes automáticos, com um banco simulado para provar login, conflitos e exclusão de conta.
+- 104 testes automáticos, com um banco simulado para provar login, conflitos e exclusão de conta.
+
 [Ver o vídeo de apresentação (1min43)](https://derickivandel5-jpg.github.io/#rotina) · código em repositório privado.
 
 ### Ferramentas
