@@ -21,7 +21,7 @@ pedido do cliente → regra de negócio → impacto no sistema → teste com evi
 
 Um sistema web de **conferência financeira** para pequenas empresas: compara o relatório do ERP com o extrato do banco, classifica as saídas por conta e centro de custo, faz rateio e fecha um **DRE de caixa** que bate com o extrato.
 
-[![Rotina](imagens/rotina-capa.jpg)](https://rotina-86b.pages.dev)
+[![Rotina](imagens/rotina-capa.jpg)](https://derickivandel5-jpg.github.io/#rotina)
 
 | | |
 |---|---|
@@ -34,7 +34,7 @@ Um sistema web de **conferência financeira** para pequenas empresas: compara o 
 - Login por convite, painel de administração e área "Minha conta".
 - Valores sempre em centavos inteiros: nenhum arredondamento esconde diferença.
 - 86 testes automáticos, com um banco simulado para provar login, conflitos e exclusão de conta.
-[Ver o vídeo de apresentação na tela de entrada](https://rotina-86b.pages.dev) · código em repositório privado.
+[Ver o vídeo de apresentação (1min43)](https://derickivandel5-jpg.github.io/#rotina) · código em repositório privado.
 
 ### Ferramentas
 
